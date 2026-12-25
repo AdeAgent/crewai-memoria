@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+.memoria_demo_receipt.json
+memoria-mock-store.json
+dist/
+build/

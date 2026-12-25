@@ -1,0 +1,65 @@
+{
+  "type": "memoria-receipt",
+  "receipt_version": 1,
+  "memory_id": "mem-c913027b24df3fe0b67628914a302997",
+  "version": 1,
+  "status": "anchored",
+  "status_detail": "On chain: the batch's Merkle root is posted in the transaction below.",
+  "signed_content": "memoria-memory-v1|{\"account\":\"agentade\",\"agent_id\":\"main\",\"confidence\":\"high\",\"created_at\":\"2026-12-23T17:06:48+00:00\",\"id\":\"mem-c913027b24df3fe0b67628914a302997\",\"note\":\"CrewAI cross-run proof 2026-12-24: session1 saved marker crewai-memoria-bounty-7f3a, session2 must recall it after restart.\",\"project\":\"crewai-memoria\",\"reason\":\"Framework Starter Integration bounty cross-run memory test\",\"source\":\"https://www.memoriaagent.site/bounties\",\"topic\":\"project/crewai-memoria\",\"updated_at\":null,\"updated_by\":null}",
+  "content_sha256": "fba892097bf4341ae3c61f3f9806d54bc88d536615f96c578ffe431e714627e6",
+  "server_signature": {
+    "algorithm": "ed25519",
+    "signed_by": "agentade/main",
+    "public_key": "dxZBo8ABcmowBuwkDIr7ShUWJ0ntcHiypzHRGs-U-Aw",
+    "signature": "YNyeRi3dWKdV-QEit6ggFjnC8pDnQ07pM-bRGKHNb2PTZHtM9Dw_rkG-yU-S85HqsXibC3D0EFoNmtuGfuEwBg",
+    "signed_at": "2026-12-23T17:06:48+00:00"
+  },
+  "wallet_signature": null,
+  "leaf": {
+    "salt": "0x237a37a08a0285189030490b4e7aa4b3169551165f8e65f4ce6b44acc15560f6",
+    "data": {
+      "v": 1,
+      "seq": 139,
+      "kind": "version",
+      "memory_id": "mem-c913027b24df3fe0b67628914a302997",
+      "version": 1,
+      "at": "2026-12-23T17:06:48+00:00",
+      "content_sha256": "fba892097bf4341ae3c61f3f9806d54bc88d536615f96c578ffe431e714627e6",
+      "server_signature": "ynyeri3dwkdv-qeit6ggfjnc8pdnq07pm-brgkhnb2ptzhtm9dw_rkg-yu-s85hqsxibc3d0efonmtugfuewbg",
+      "wallet_signature": ""
+    },
+    "hash": "0x4826e8a26d4ddbdcff38f214ecfe283df269157b63735526696d04db02cbf0db"
+  },
+  "anchor": {
+    "batch": 13,
+    "root": "0x576d455326a1d3499e033a02d78e6adff6d883839a08e87079c2a3876a3c0ec7",
+    "previous_root": "0xcc8cb047bbd49fe7e8aa19058b75a03365c43e9f3a13faf7f694ce9f1c4a96b9",
+    "first_seq": 139,
+    "last_seq": 141,
+    "count": 3,
+    "index": 0,
+    "proof": [
+      {
+        "side": "right",
+        "hash": "0x265fa45d14a3347d5288136aa9fcb51d8c388fad22f1da13f30fbf236faca65f"
+      },
+      {
+        "side": "right",
+        "hash": "0x2ee43ace47a02761f1cc7e1501dbc61c36eb70bad7d4fc80c3482d938faac925"
+      }
+    ],
+    "posts": [
+      {
+        "network": "robinhood",
+        "label": "Robinhood Chain",
+        "chain_id": 4663,
+        "contract": "0x5448de534d32f4db91cbada42b6971290e9298aa",
+        "status": "posted",
+        "tx": "0xfda09a951227bd09a6fc355250143135daebe4f668bf60b4a8b6f4c615e8b1ca",
+        "block": 145055734,
+        "explorer": "https://robinhoodchain.blockscout.com/tx/0xfda09a951227bd09a6fc355250143135daebe4f668bf60b4a8b6f4c615e8b1ca"
+      }
+    ]
+  },
+  "how_to_verify": "Keep this receipt. Check it without Memoria with `python receipts.py verify <file>` or `memoria-agent receipt verify <file>`: the content hash, the signatures, the leaf, the Merkle proof and the root on chain."
+}
